@@ -1,0 +1,8 @@
+target/
+.settings/
+.classpath
+.project
+.allure/
+test-output/
+.idea/
+*.class
